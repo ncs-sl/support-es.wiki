@@ -72,7 +72,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 <img width = 300 height = 500 src = "https://i.pinimg.com/564x/a9/ea/3d/a9ea3d1193eaf1175f39609a099ff9c4.jpg" />
 
-**Recuperación racial**: usa la habilidad "Puñetazo" para robar puntos raciales a los enemigos.
+**Recuperación racial**: usa la habilidad "Punch" para robar puntos raciales a los enemigos.
 
 **Habilidad especial**: `Chernobyl`: causa daño con el tiempo a los enemigos afectados en el área
 
@@ -125,7 +125,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 **Recuperación racial**: usan la habilidad de "Podredumbre" para recuperar puntos raciales y resistencia a cambio de salud.
 
-**Habilidad especial**: `Resucitar` - Pueden revivirse a sí mismos 😮
+**Habilidad especial**: `Resurrect` - Pueden revivirse a sí mismos 😮
 
 **Fuerza**: Capacidades moderadas de recuperación de resistencia. También puede volver a la vida después de ser asesinado. Tener un [Sanador] zombi ("https://github.com/ncs-sl/support-en/wiki/Races-%26-classes") en tu equipo puede ser muy útil.
 
