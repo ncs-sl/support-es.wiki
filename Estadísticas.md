@@ -1,5 +1,5 @@
 # Descripción
-Cada usuario obtendrá XP con el tiempo. Cuando el usuario suba de nivel, obtendrá 10 puntos de estadísticas para invertir en cualquiera de las estadísticas del personaje. Hemos creado un sistema totalmente personalizable en el que puedes crear el personaje que quieras. Cada punto de estadística que uses o malgastes es importante.
+Cada usuario obtendrá XP con el tiempo. Cuando el usuario suba de nivel, obtendrá `10` puntos de estadísticas para invertir en cualquiera de las estadísticas del personaje. Hemos creado un sistema totalmente personalizable en el que puedes crear el personaje que quieras. Cada punto de estadística que uses o malgastes es importante.
 
 ## Estadísticas
 
