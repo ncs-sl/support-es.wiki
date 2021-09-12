@@ -15,7 +15,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 * **DPS**: Tirano
 * **Sanador**: XenoMedic
 * **Tanque**: Devastador
-* **Lanzador**: Telepath
+* **Mago**: Telepath
 
 # Android
 
@@ -32,7 +32,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 * **DPS**: Ejecutor
 * **Sanador**: Instalador
 * **Tanque**: Centinela
-* **Lanzador**: Destinatario
+* **Mago**: Destinatario
 
 # Fae
 
@@ -49,7 +49,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 * **DPS**: Gran Señor
 * **Sanador**: Duende
 * **Tanque**: Orco
-* **Lanzador**: Vidente
+* **Mago**: Vidente
 
 # Gárgola
 
@@ -66,4 +66,4 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 * **DPS**: escoria
 * **Sanador**: Magma
 * **Tanque**: Roca
-* **Lanzador**: Golem
+* **Mago**: Golem
