@@ -59,8 +59,8 @@ Afectará al enemigo más cercano frente al lanzador.
 * **HealSelf:** Recupera la salud y obtiene una regeneración de salud activa durante un breve período de tiempo.
 * **Heal:** Cura la salud de un objetivo aliado y elimina los efectos aturdidores.
 * **Recover:** Cura la stamina de un objetivo aliado y elimina los efectos débiles.
-* **Revive:** Revivir es un objetivo aliado
-* **PoisonCut:** Cura la salud de un objetivo aliado y elimina los efectos de envenenamiento
+* **Revive:** Revive a un objetivo
+* **PoisonCut:** Cura la salud de un objetivo y elimina los efectos de envenenamiento
 
 ### Tanque
 
