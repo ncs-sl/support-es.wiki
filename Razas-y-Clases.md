@@ -4,7 +4,7 @@
 
 **Recuperación racial**: utiliza la habilidad "Conjure" para ganar puntos raciales.
 
-**Habilidad especial**: `Evolución`
+**Habilidad especial**: `Evolution`
 
 **Fortaleza**: `Fuerza general con altas capacidades de curación`
 
@@ -40,7 +40,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 **Recuperación racial**: usa la habilidad "Confundir" para ganar puntos raciales.
 
-**Habilidad especial**: `Silencio`
+**Habilidad especial**: `SIlence`
 
 **Fuerza**: `Puede evitar que los enemigos usen cualquier habilidad temporalmente. Alta capacidad de auto-curación`
 
