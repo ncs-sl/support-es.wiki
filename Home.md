@@ -13,6 +13,9 @@ Es por eso que proporcionamos un repositorio para informar problemas o solicitar
 
 Desarrolladores: [EzeBongiovi](https://github.com/ezebongiovi), Aguila Kubrick
 
+# Donde se encuentra activo el sistema?
+Puedes visitar nuestro laboratorio de desarrollo y campo de pruebas dentro del juego. [LANDMARK LINK](http://maps.secondlife.com/secondlife/Tawa/68/18/82)
+
 # ¿Como funciona el sistema?
 
 Vé y pruébalo tú mism@!
