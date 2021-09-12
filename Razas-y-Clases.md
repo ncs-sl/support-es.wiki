@@ -97,10 +97,10 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 **Descripción**: Los vampiros son enemigos engañosos. Pueden parecer vulnerables, pero sus altas capacidades de autocuración pueden cambiar las cosas de manera positiva para ellos.
 
-* ** DPS **: Maestro
-* ** Sanador **: Mender
-* ** Tanque **: Cerberus
-* ** Lanzador **: Chupasangre
+* **DPS**: Master
+* **Sanador**: Mender
+* **Tanque**: Cerberus
+* **Lanzador**: BloodSucker
 
 # WereWolf
 
