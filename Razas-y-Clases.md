@@ -112,7 +112,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 **Fuerza**: Se benefician del daño recibido.
 
-** Descripción **: Esta es una raza que te permitirá dañarlos. ¡Porque lo necesitan! Así que ten cuidado, puedes pensar que estás ganando una pelea aquí, pero puedes estar equivocado.
+**Descripción**: Esta es una raza que te permitirá dañarlos. ¡Porque lo necesitan! Así que ten cuidado, puedes pensar que estás ganando una pelea aquí, pero puedes estar equivocado.
 
 * **DPS**: Alfa
 * **Sanador**: Kappa
