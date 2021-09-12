@@ -59,79 +59,79 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 **Habilidad especial**: `Rock`
 
-**Fuerza**: `Alta capacidad de autocuración. Alta resistencia`
+**Fuerza**: `Capacidades moderadas de autocuración. Alta resistencia`
 
-**Descripción**: `Por completar`
+**Descripción**: Pueden volverse temporalmente invulnerable. Atentos al ¡chat! 👀 
 
-* **DPS**: escoria
-* **Sanador**: Magma
-* **Tanque**: Roca
-* **Lanzador**: Golem
+* **DPS**: Scoria
+* **Healer**: Magma
+* **Tank**: Rock
+* **Caster**: Golem
 
 # Mortal
 
 <img width = 300 height = 500 src = "https://i.pinimg.com/564x/a9/ea/3d/a9ea3d1193eaf1175f39609a099ff9c4.jpg" />
 
-**Recuperación racial**: `Por completar`
+**Recuperación racial**: usa la habilidad "Puñetazo" para robar puntos raciales a los enemigos.
 
-**Habilidad especial**: `Por completar`
+**Habilidad especial**: `Chernobyl`: causa daño con el tiempo a los enemigos afectados en el área
 
-**Fuerza**: `Por completar`
+**Fuerza**: `Puede drenar puntos raciales del enemigo y causar daño moderado con el tiempo en el área`
 
-**Descripción**: `Por completar`
+**Descripción**: Los mortales son una raza que carece de dones especiales naturales, pero en lugar de tener poderes especiales, tienen algo más. Su naturaleza destructiva dañará todo en su camino. Tienen un daño de área considerable y efectos de robo racial.
 
-* **DPS**: `Por completar`
-* **Sanador**: `Por completar`
-* **Tanque**: `Por completar`
-* **Lanzador**: `Por completar`
+* **DPS**: Warrior
+* **Healer**: Medic
+* **Tank**: Defender
+* **Caster**: Sorcerer
 
-# Vampiro
+# Vampire
 
 <img width = 400 height = 500 src = "https://i.pinimg.com/564x/33/eb/c5/33ebc59008f9ca680a7c2f97009df793.jpg" />
 
-**Recuperación racial**: `Por completar`
+**Recuperación racial**: `Swoon` recuperará resistencia, salud y puntos raciales sin costo alguno.
 
-**Habilidad especial**: `Por completar`
+**Habilidad especial**: `SwoonHeal` - Recupera la resistencia y la salud a cambio de puntos raciales.
 
-**Fuerza**: `Por completar`
+**Fuerza**: Altas capacidades de "autocuración". Puede recuperarse de situaciones cercanas a la muerte con mucha facilidad.
 
-**Descripción**: `Por completar`
+**Descripción**: Los vampiros son enemigos engañosos. Pueden parecer vulnerables, pero sus altas capacidades de autocuración pueden cambiar las cosas de manera positiva para ellos.
 
-* **DPS**: `Por completar`
-* **Sanador**: `Por completar`
-* **Tanque**: `Por completar`
-* **Lanzador**: `Por completar`
+* ** DPS **: Maestro
+* ** Sanador **: Mender
+* ** Tanque **: Cerberus
+* ** Lanzador **: Chupasangre
 
-# Hombre lobo
+# WereWolf
 
 <img width = 400 height = 500 src = "https://i.pinimg.com/564x/5e/90/84/5e9084d24d75cb12d1a047eba2fb6f80.jpg" />
 
-**Recuperación racial**: `Por completar`
+**Recuperación racial**: recuperan puntos raciales al recibir daño.
 
-**Habilidad especial**: `Por completar`
+**Habilidad especial**: `Reflect` - Refleja el daño recibido de cualquier fuente.
 
-**Fuerza**: `Por completar`
+**Fuerza**: Se benefician del daño recibido.
 
-**Descripción**: `Por completar`
+** Descripción **: Esta es una raza que te permitirá dañarlos. ¡Porque lo necesitan! Así que ten cuidado, puedes pensar que estás ganando una pelea aquí, pero puedes estar equivocado.
 
-* **DPS**: `Por completar`
-* **Sanador**: `Por completar`
-* **Tanque**: `Por completar`
-* **Lanzador**: `Por completar`
+* **DPS**: Alfa
+* **Sanador**: Kappa
+* **Tanque**: Epsilon
+* **Caster**: Gamma
 
-# Zombi
+# Zombie
 
 <img width = 400 height = 500 src = "https://i.pinimg.com/564x/11/64/6d/11646d131730f8da7c0152e69b2697fb.jpg" />
 
-**Recuperación racial**: `Por completar`
+**Recuperación racial**: usan la habilidad de "Podredumbre" para recuperar puntos raciales y resistencia a cambio de salud.
 
-**Habilidad especial**: `Por completar`
+**Habilidad especial**: `Resucitar` - Pueden revivirse a sí mismos 😮
 
-**Fuerza**: `Por completar`
+**Fuerza**: Capacidades moderadas de recuperación de resistencia. También puede volver a la vida después de ser asesinado. Tener un [Sanador] zombi ("https://github.com/ncs-sl/support-en/wiki/Races-%26-classes") en tu equipo puede ser muy útil.
 
-**Descripción**: `Por completar`
+**Descripción**: Los zombis están muertos. Entonces, ¿por qué intentas matarlos?
 
-* **DPS**: `Por completar`
-* **Sanador**: `Por completar`
-* **Tanque**: `Por completar`
-* **Lanzador**: `Por completar`
+* **DPS**: Ghoul
+* **Sanador**: Macabre
+* **Tanque**: Berserker
+* **Lanzador**: Necromancer
