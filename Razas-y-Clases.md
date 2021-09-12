@@ -2,7 +2,7 @@
 
 <img width = 400 height = 400 src = "https://i.pinimg.com/564x/b5/ba/a3/b5baa3c085cd515dd77f94692b095834.jpg" />
 
-**Recuperación racial**: utiliza la habilidad "Conjure" para ganar puntos raciales.
+**Recuperación racial**: utiliza la habilidad `Abduction` para ganar puntos raciales.
 
 **Habilidad especial**: `Evolution`
 
@@ -38,7 +38,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 <img width = 300 height = 500 src = "https://i.pinimg.com/564x/26/f6/05/26f605946331fc02a7d5607273535c22.jpg" />
 
-**Recuperación racial**: usa la habilidad "Confuse" para ganar puntos raciales.
+**Recuperación racial**: usa la habilidad "Conjure" para ganar puntos raciales.
 
 **Habilidad especial**: `Silence`
 
