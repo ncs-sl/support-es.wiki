@@ -7,7 +7,7 @@ Cada usuario obtendrá XP con el tiempo. Cuando el usuario suba de nivel, obtend
   * Determina la salud máxima del usuario.
   * Determina los puntos raciales máximos del usuario.
 * **Endurance:**
-  * Determina la resistencia máxima del usuario.
+  * Determina la stamina máxima del usuario.
 * **Will:**
   * Determina las posibilidades de evitar los efectos de las habilidades.
 * **Intelligence:**
