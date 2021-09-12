@@ -15,4 +15,4 @@ Desarrolladores: [EzeBongiovi](https://github.com/ezebongiovi), Aguila Kubrick
 
 # ¿Como funciona el sistema?
 
-¡Visite nuestro Wiki para obtener información sobre las habilidades, carreras, clases y más!
+Vé y pruébalo tú mism@!
