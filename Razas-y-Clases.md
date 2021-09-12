@@ -21,7 +21,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 <img width = 350 height = 500 src = "https://i.pinimg.com/564x/91/20/ee/9120ee108876ab1cf2b764474b31cc3b.jpg" />
 
-**Recuperación racial**: usa la habilidad "Hook" para ganar puntos raciales.
+**Recuperación racial**: usa la habilidad `Hook` para ganar puntos raciales.
 
 **Habilidad especial**: `BioRegen`
 
