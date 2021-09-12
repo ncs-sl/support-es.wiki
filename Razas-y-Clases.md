@@ -1,20 +1,20 @@
-# Extraterrestre
+# Alien
 
 <img width = 400 height = 400 src = "https://i.pinimg.com/564x/b5/ba/a3/b5baa3c085cd515dd77f94692b095834.jpg" />
 
-**Recuperación racial**: utiliza la habilidad "Secuestro" para ganar puntos raciales.
+**Recuperación racial**: utiliza la habilidad "Conjure" para ganar puntos raciales.
 
 **Habilidad especial**: `Evolución`
 
-**Fuerza**: `Fuerza general con alta autocuración`
+**Fortaleza**: `Fuerza general con altas capacidades de curación`
 
 **Descripción**: Alien es una carrera que se sentiría cómoda en cualquier clase. Su habilidad de "recuperación racial" proporciona
 el Alien con un notable efecto autocurativo. Además, su "habilidad especial" permite que esta carrera aumente temporalmente.
 son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualquier aspecto de la "construcción de estadísticas" del personaje.
 
-* **DPS**: Tirano
+* **DPS**: Tyrant
 * **Sanador**: XenoMedic
-* **Tanque**: Devastador
+* **Tanque**: Ravager
 * **Mago**: Telepath
 
 # Android
@@ -29,10 +29,10 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 **Descripción**: Android es un enemigo peligroso ya que puede robar puntos raciales a sus enemigos. Su "habilidad especial" es una fuerte regeneración de resistencia. Lo que hace que la carrera sea particularmente útil para las personas cuya jugabilidad usa grandes cantidades de resistencia en pequeños períodos de tiempo.
 
-* **DPS**: Ejecutor
-* **Sanador**: Instalador
-* **Tanque**: Centinela
-* **Mago**: Destinatario
+* **DPS**: Enforcer
+* **Sanador**: Fitter
+* **Tanque**: Sentry
+* **Mago**: Targeter
 
 # Fae
 
@@ -46,12 +46,12 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 **Descripción**: Fae es un enemigo peligroso debido a sus fuertes capacidades de curación y la forma en que puede desactivar temporalmente a los enemigos.
 
-* **DPS**: Gran Señor
-* **Sanador**: Duende
-* **Tanque**: Orco
-* **Mago**: Vidente
+* **DPS**: GreatLord
+* **Sanador**: Leprechaun
+* **Tanque**: Orc
+* **Mago**: Seer
 
-# Gárgola
+# Gargoyle
 
 <img width = 350 height = 500 src = "https://i.pinimg.com/564x/47/39/e0/4739e068f93098334c4a5fd68bee25e8.jpg" />
 
@@ -63,7 +63,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 **Descripción**: -
 
-* **DPS**: escoria
+* **DPS**: Scoria
 * **Sanador**: Magma
-* **Tanque**: Roca
+* **Tanque**: Rock
 * **Mago**: Golem
