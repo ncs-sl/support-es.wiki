@@ -25,7 +25,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 **Habilidad especial**: `BioRegen`
 
-**Fuerza**: `Drena los puntos raciales del enemigo. Recuperación de alta resistencia`
+**Fuerza**: `Drena los puntos raciales del enemigo. Alta recuperación de stamina`
 
 **Descripción**: Android es un enemigo peligroso ya que puede robar puntos raciales a sus enemigos. Su "habilidad especial" es una fuerte regeneración de resistencia. Lo que hace que la carrera sea particularmente útil para las personas cuya jugabilidad usa grandes cantidades de resistencia en pequeños períodos de tiempo.
 
@@ -42,7 +42,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 **Habilidad especial**: `Silencio`
 
-**Fuerza**: `Puede evitar que los enemigos usen cualquier habilidad temporalmente. Alta recuperación de autocuración`
+**Fuerza**: `Puede evitar que los enemigos usen cualquier habilidad temporalmente. Alta capacidad de auto-curación`
 
 **Descripción**: Fae es un enemigo peligroso debido a sus fuertes capacidades de curación y la forma en que puede desactivar temporalmente a los enemigos.
 
