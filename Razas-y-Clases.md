@@ -61,9 +61,77 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 **Fuerza**: `Alta capacidad de autocuración. Alta resistencia`
 
-**Descripción**: -
+**Descripción**: `Por completar`
 
-* **DPS**: Scoria
+* **DPS**: escoria
 * **Sanador**: Magma
-* **Tanque**: Rock
-* **Mago**: Golem
+* **Tanque**: Roca
+* **Lanzador**: Golem
+
+# Mortal
+
+<img width = 300 height = 500 src = "https://i.pinimg.com/564x/a9/ea/3d/a9ea3d1193eaf1175f39609a099ff9c4.jpg" />
+
+**Recuperación racial**: `Por completar`
+
+**Habilidad especial**: `Por completar`
+
+**Fuerza**: `Por completar`
+
+**Descripción**: `Por completar`
+
+* **DPS**: `Por completar`
+* **Sanador**: `Por completar`
+* **Tanque**: `Por completar`
+* **Lanzador**: `Por completar`
+
+# Vampiro
+
+<img width = 400 height = 500 src = "https://i.pinimg.com/564x/33/eb/c5/33ebc59008f9ca680a7c2f97009df793.jpg" />
+
+**Recuperación racial**: `Por completar`
+
+**Habilidad especial**: `Por completar`
+
+**Fuerza**: `Por completar`
+
+**Descripción**: `Por completar`
+
+* **DPS**: `Por completar`
+* **Sanador**: `Por completar`
+* **Tanque**: `Por completar`
+* **Lanzador**: `Por completar`
+
+# Hombre lobo
+
+<img width = 400 height = 500 src = "https://i.pinimg.com/564x/5e/90/84/5e9084d24d75cb12d1a047eba2fb6f80.jpg" />
+
+**Recuperación racial**: `Por completar`
+
+**Habilidad especial**: `Por completar`
+
+**Fuerza**: `Por completar`
+
+**Descripción**: `Por completar`
+
+* **DPS**: `Por completar`
+* **Sanador**: `Por completar`
+* **Tanque**: `Por completar`
+* **Lanzador**: `Por completar`
+
+# Zombi
+
+<img width = 400 height = 500 src = "https://i.pinimg.com/564x/11/64/6d/11646d131730f8da7c0152e69b2697fb.jpg" />
+
+**Recuperación racial**: `Por completar`
+
+**Habilidad especial**: `Por completar`
+
+**Fuerza**: `Por completar`
+
+**Descripción**: `Por completar`
+
+* **DPS**: `Por completar`
+* **Sanador**: `Por completar`
+* **Tanque**: `Por completar`
+* **Lanzador**: `Por completar`
