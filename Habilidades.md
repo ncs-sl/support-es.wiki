@@ -81,7 +81,7 @@ Afectará al enemigo más cercano frente al lanzador.
 
 ### Sanador
 
-* **Empower:** Aumenta temporalmente el daño cuerpo a cuerpo del objetivo. También mejora su [**perception**](https://github.com/ncs-sl/support-es/wiki/Stats)
+* **Empower:** Aumenta temporalmente el daño cuerpo a cuerpo del objetivo. También mejora su [**perception**](https://github.com/ncs-sl/support-es/wiki/Estad%C3%ADsticas)
 * **Flank:** Aumenta temporalmente la armadura a un objetivo aliado
 * **Endurance:** Aumenta temporalmente la stamina máxima a cambio de puntos raciales
 * **TeamHeal:** Cura a los aliados en el área con un efecto de regeneración.
