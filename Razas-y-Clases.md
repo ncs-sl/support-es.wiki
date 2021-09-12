@@ -21,7 +21,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 <img width = 350 height = 500 src = "https://i.pinimg.com/564x/91/20/ee/9120ee108876ab1cf2b764474b31cc3b.jpg" />
 
-**Recuperación racial**: usa la habilidad "Gancho" para ganar puntos raciales.
+**Recuperación racial**: usa la habilidad "Hook" para ganar puntos raciales.
 
 **Habilidad especial**: `BioRegen`
 
@@ -38,9 +38,9 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 <img width = 300 height = 500 src = "https://i.pinimg.com/564x/26/f6/05/26f605946331fc02a7d5607273535c22.jpg" />
 
-**Recuperación racial**: usa la habilidad "Confundir" para ganar puntos raciales.
+**Recuperación racial**: usa la habilidad "Confuse" para ganar puntos raciales.
 
-**Habilidad especial**: `SIlence`
+**Habilidad especial**: `Silence`
 
 **Fuerza**: `Puede evitar que los enemigos usen cualquier habilidad temporalmente. Alta capacidad de auto-curación`
 
