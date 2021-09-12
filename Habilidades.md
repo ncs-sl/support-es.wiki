@@ -27,7 +27,7 @@ Afectará al enemigo más cercano frente al lanzador.
 
 * **Dart:** Carga sobre un enemigo seleccionado causando daño y aturdiéndolo.
 * **Wreck:** Causa daño a lo largo del tiempo a un objetivo enemigo.
-* **Choke:** Roba la resistencia de un objetivo enemigo y lo debilita.
+* **Choke:** Roba la staminade un objetivo enemigo y lo debilita.
 * **Strike:** Daña la salud de un objetivo enemigo y lo debilita.
 
 ### Sanador
@@ -44,8 +44,8 @@ Afectará al enemigo más cercano frente al lanzador.
 ### Mago
 
 * **VooDoo:** Causa daño a lo largo del tiempo a un objetivo enemigo
-* **Jinx:** Causa daño a la salud y resistencia de un objetivo enemigo a cambio de tus puntos raciales. El enemigo también es maldecido
-* **GritDraw:** Causa daño a la resistencia de un objetivo enemigo y lo debilita.
+* **Jinx:** Causa daño a la salud y stamina de un objetivo enemigo a cambio de tus puntos raciales. El enemigo también es maldecido
+* **GritDraw:** Causa daño a la stamina de un objetivo enemigo y lo debilita.
 
 ***
 
@@ -58,7 +58,7 @@ Afectará al enemigo más cercano frente al lanzador.
 
 * **HealSelf:** Recupera la salud y obtiene una regeneración de salud activa durante un breve período de tiempo.
 * **Heal:** Cura la salud de un objetivo aliado y elimina los efectos aturdidores.
-* **Recover:** Cura la resistencia de un objetivo aliado y elimina los efectos débiles.
+* **Recover:** Cura la stamina de un objetivo aliado y elimina los efectos débiles.
 * **Revive:** Revivir es un objetivo aliado
 * **PoisonCut:** Cura la salud de un objetivo aliado y elimina los efectos de envenenamiento
 
@@ -68,7 +68,7 @@ Afectará al enemigo más cercano frente al lanzador.
 
 ### Mago
 
-* **Revitalize:** Proporciona resistencia a un objetivo aliado
+* **Revitalize:** Proporciona stamina a un objetivo aliado
 * **GritAlly:** Recupera la salud y elimina los efectos deslumbrantes
 
 ***
@@ -83,7 +83,7 @@ Afectará al enemigo más cercano frente al lanzador.
 
 * **Empower:** Aumenta temporalmente el daño cuerpo a cuerpo a un objetivo aliado
 * **Flank:** Aumenta temporalmente la armadura a un objetivo aliado
-* **Endurance:** Aumenta temporalmente la resistencia máxima a cambio de puntos raciales
+* **Endurance:** Aumenta temporalmente la stamina máxima a cambio de puntos raciales
 * **TeamHeal:** Cura a los aliados en el área con un efecto de regeneración.
 
 ### Tanque
@@ -94,4 +94,4 @@ Afectará al enemigo más cercano frente al lanzador.
 
 ### Mago
 
-* **SelfScreen:** Aumenta temporalmente su armadura y cura una pequeña cantidad de resistencia a cambio de puntos raciales
+* **SelfScreen:** Aumenta temporalmente su armadura y cura una pequeña cantidad de stamina a cambio de puntos raciales
