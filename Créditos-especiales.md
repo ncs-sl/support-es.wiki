@@ -1,5 +1,3 @@
-# Créditos especiales
-
 Queremos agradecer a todos los que nos ayudaron durante el proceso de desarrollo:
 
 **QA tester:** 
