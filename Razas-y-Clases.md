@@ -127,7 +127,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 **Habilidad especial**: `Resurrect` - Pueden revivirse a sí mismos 😮
 
-**Fuerza**: Capacidades moderadas de recuperación de resistencia. También puede volver a la vida después de ser asesinado. Tener un [Sanador] zombi ("https://github.com/ncs-sl/support-en/wiki/Races-%26-classes") en tu equipo puede ser muy útil.
+**Fuerza**: Capacidades moderadas de recuperación de resistencia. También puede volver a la vida después de ser asesinado. Tener un [Sanador]("https://github.com/ncs-sl/support-en/wiki/Races-%26-classes") zombi en tu equipo puede ser muy útil.
 
 **Descripción**: Los zombis están muertos. Entonces, ¿por qué intentas matarlos?
 
