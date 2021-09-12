@@ -27,7 +27,7 @@ Afectará al enemigo más cercano frente al lanzador.
 
 * **Dart:** Carga sobre un enemigo seleccionado causando daño y aturdiéndolo.
 * **Wreck:** Causa daño a lo largo del tiempo a un objetivo enemigo.
-* **Choke:** Roba la staminade un objetivo enemigo y lo debilita.
+* **Choke:** Roba la stamina de un objetivo enemigo y lo debilita.
 * **Strike:** Daña la salud de un objetivo enemigo y lo debilita.
 
 ### Sanador
