@@ -7,7 +7,7 @@ Cada **raza** tiene una habilidad y fuerza especial que las hace únicas. Inclus
 
 Las habilidades de área pueden afectar al lanzador y a las personas que lo rodean. Las habilidades de área ofensiva solo afectarán a las personas que usen una etiqueta de grupo **diferente** a la del lanzador. Las habilidades del área de sanación o apoyo solo afectarán a los usuarios que lleven la **misma** etiqueta de grupo que el lanzador.
 
-### Destreza objetivo
+### Habilidad de objetivo
 
 Afectará al usuario objetivo ya sea que la habilidad sea ofensiva, curativa o de apoyo.
 
