@@ -8,8 +8,8 @@
 
 **Fortaleza**: `Fuerza general con altas capacidades de curación`
 
-**Descripción**: Alien es una carrera que se sentiría cómoda en cualquier clase. Su habilidad de "recuperación racial" proporciona
-el Alien con un notable efecto autocurativo. Además, su "habilidad especial" permite que esta carrera aumente temporalmente.
+**Descripción**: Alien es una raza que se sentiría cómoda en cualquier clase. Su habilidad de "recuperación racial" proporciona
+el Alien con un notable efecto autocurativo. Además, su "habilidad especial" permite que esta raza aumente temporalmente.
 son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualquier aspecto de la "construcción de estadísticas" del personaje.
 
 * **DPS**: Tyrant
@@ -27,7 +27,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 **Fuerza**: `Drena los puntos raciales del enemigo. Alta recuperación de stamina`
 
-**Descripción**: Android es un enemigo peligroso ya que puede robar puntos raciales a sus enemigos. Su "habilidad especial" es una fuerte regeneración de resistencia. Lo que hace que la carrera sea particularmente útil para las personas cuya jugabilidad usa grandes cantidades de resistencia en pequeños períodos de tiempo.
+**Descripción**: Android es un enemigo peligroso ya que puede robar puntos raciales a sus enemigos. Su "habilidad especial" es una fuerte regeneración de resistencia. Lo que hace que la raza sea particularmente útil para las personas cuya jugabilidad usa grandes cantidades de resistencia en pequeños períodos de tiempo.
 
 * **DPS**: Enforcer
 * **Sanador**: Fitter
