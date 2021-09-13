@@ -8,9 +8,8 @@
 
 **Fortaleza**: `Fuerza general con altas capacidades de curación`
 
-**Descripción**: Alien es una raza que se sentiría cómoda en cualquier clase. Su habilidad de "recuperación racial" proporciona
-el Alien con un notable efecto autocurativo. Además, su "habilidad especial" permite que esta raza aumente temporalmente.
-son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualquier aspecto de la "construcción de estadísticas" del personaje.
+**Descripción**: Alien es una raza que se sentiría cómoda en cualquier clase. Su habilidad de `recuperación racial` proporciona
+el Alien con un notable efecto autocurativo. Además, su `habilidad especial` permite que esta raza aumente temporalmente todas sus estadísticas. Lo que hace que el "Alien" sea más fuerte en cualquier aspecto de la "construcción de estadísticas" del personaje. Ideal para principiantes o jugadores que disfrutan ser relativamente fuertes en todos los aspectos.
 
 * **DPS**: Tyrant
 * **Sanador**: XenoMedic
