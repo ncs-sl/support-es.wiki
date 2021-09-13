@@ -110,7 +110,7 @@ son puntos de estadísticas. Lo que hace que el "Alien" sea más fuerte en cualq
 
 **Habilidad especial**: `Reflect` - Refleja el daño recibido de cualquier fuente.
 
-**Fuerza**: Se benefician del daño recibido. Aumentan el daño fisico causado en función al porcentaje de vida faltante.
+**Fuerza**: Se benefician del daño recibido.
 
 **Descripción**: Esta es una raza que te permitirá dañarlos. ¡Porque lo necesitan! Así que ten cuidado, puedes pensar que estás ganando una pelea aquí, pero puedes estar equivocado.
 
