@@ -122,11 +122,11 @@ el Alien con un notable efecto autocurativo. Además, su `habilidad especial` pe
 
 <img width = 400 height = 500 src = "https://i.pinimg.com/564x/11/64/6d/11646d131730f8da7c0152e69b2697fb.jpg" />
 
-**Recuperación racial**: usan la habilidad de "Podredumbre" para recuperar puntos raciales y resistencia a cambio de salud.
+**Recuperación racial**: usan la habilidad de `Rot` para recuperar puntos raciales y stamina a cambio de salud.
 
 **Habilidad especial**: `Resurrect` - Pueden revivirse a sí mismos 😮
 
-**Fuerza**: Capacidades moderadas de recuperación de resistencia. También puede volver a la vida después de ser asesinado. Tener un [Sanador](https://github.com/ncs-sl/support-en/wiki/Races-%26-classes) zombi en tu equipo puede ser muy útil.
+**Fuerza**: Capacidades moderadas de recuperación de stamina. También puede volver a la vida después de ser asesinado. Tener un [Sanador](https://github.com/ncs-sl/support-en/wiki/Races-%26-classes) zombi en tu equipo puede ser muy útil.
 
 **Descripción**: Los zombis están muertos. Entonces, ¿por qué intentas matarlos?
 
