@@ -26,7 +26,7 @@ el Alien con un notable efecto autocurativo. Además, su `habilidad especial` pe
 
 **Fuerza**: `Drena los puntos raciales del enemigo. Alta recuperación de stamina`
 
-**Descripción**: Android es un enemigo peligroso ya que puede robar puntos raciales a sus enemigos. Su "habilidad especial" es una fuerte regeneración de resistencia. Lo que hace que la raza sea particularmente útil para las personas cuya jugabilidad usa grandes cantidades de resistencia en pequeños períodos de tiempo.
+**Descripción**: Android es un enemigo peligroso ya que puede robar puntos raciales a sus enemigos. Su "habilidad especial" es una fuerte regeneración de stamina. Lo que hace que la raza sea particularmente útil para las personas cuya jugabilidad usa grandes cantidades de stamina en pequeños períodos de tiempo.
 
 * **DPS**: Enforcer
 * **Sanador**: Fitter
@@ -88,9 +88,9 @@ el Alien con un notable efecto autocurativo. Además, su `habilidad especial` pe
 
 <img width = 400 height = 500 src = "https://i.pinimg.com/564x/33/eb/c5/33ebc59008f9ca680a7c2f97009df793.jpg" />
 
-**Recuperación racial**: `Swoon` recuperará resistencia, salud y puntos raciales sin costo alguno.
+**Recuperación racial**: `Swoon` recuperará stamina, salud y puntos raciales sin costo alguno.
 
-**Habilidad especial**: `SwoonHeal` - Recupera la resistencia y la salud a cambio de puntos raciales.
+**Habilidad especial**: `SwoonHeal` - Recupera la stamina y la salud a cambio de puntos raciales.
 
 **Fuerza**: Altas capacidades de "autocuración". Puede recuperarse de situaciones cercanas a la muerte con mucha facilidad.
 
