@@ -1,9 +1,10 @@
 # ¿Cómo crear un evento?
 Cómo dueño de un Sim en NCS deberá crear una tarjeta de notas (notecard) que contenga la siguiente información:
 
-El conjunto de reglas del evento. Tener claro lo que debe hacer un usuario para convertirse en ganador del evento.
+* El conjunto de reglas del evento. Tener claro lo que debe hacer un usuario para convertirse en ganador del evento.
 La cantidad de experiencia recompensada a los ganadores.
-Envíe la tarjeta de notas a un director general global (Global GM) y analice las fechas disponibles para que se lleve a cabo el evento.
+
+* Envíe la tarjeta de notas a un director general global (Global GM) y analice las fechas disponibles para que se lleve a cabo el evento.
 
 # Recompensa de un evento
 La recompensa está compuesta por dos factores:
